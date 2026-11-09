@@ -1,0 +1,10 @@
+project: savantenvs/stk-code
+target: fuzz_xml_node
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_xml_node/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_xml_node
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/fuzz_xml_node/fuzz_xml_node.dict

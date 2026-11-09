@@ -1,0 +1,10 @@
+project: savantenvs/stk-code
+target: fuzz_po_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_po_parser/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_po_parser
+    libfuzzer: true
+    timeout: 3
+    dictionary: /mayhem/mayhem/fuzz_po_parser/fuzz_po_parser.dict

@@ -1,0 +1,4 @@
+<kart name="Tux" version="4" color="0.3 0.4 0.5" model-file="tux.spm">
+  <speed-weighted-objects><object position="0 0 0" model="wheel.spm"/></speed-weighted-objects>
+  <wheels><front-right position="0.5 0.2 0.8" radius="0.3"/></wheels>
+</kart>
