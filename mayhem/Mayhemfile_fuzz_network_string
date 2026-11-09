@@ -1,0 +1,10 @@
+project: savantenvs/stk-code
+target: fuzz_network_string
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_network_string/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_network_string
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/fuzz_network_string/fuzz_network_string.dict

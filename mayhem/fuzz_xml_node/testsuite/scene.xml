@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<scene name="test" version="3">
+  <object name="box" xyz="1 2 3" hpr="0 90 0" scale="1 1 1" enabled="true"/>
+  <light color="255 128 0" radius="12.5" energy="1.5"/>
+  <track id="7" width="4" height="2" list="1 2 3 4"/>
+</scene>
